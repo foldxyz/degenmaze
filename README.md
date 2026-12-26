@@ -1,2 +1,2 @@
 # degenmaze
-DeGenerative Maze Art - generative maze NFT collection on BNB Chain. 10,000 supply, free mint.
+DeGenerative Maze Art - generative maze NFT collection, launch chain TBA. 10,000 supply, free mint.
